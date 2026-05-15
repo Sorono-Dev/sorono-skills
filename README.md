@@ -58,6 +58,12 @@ Setup / scaffold:
 | `/sorono-reanimated-animation` | Scaffold a Reanimated 4 animation (worklets on UI thread) |
 | `/sorono-uncontrolled-form` | Convert a controlled input to uncontrolled (refs) for perf-critical fields |
 
+## Documentation
+
+Full reference for what each skill does and why:
+- 🇫🇷 [docs/SKILLS.fr.md](docs/SKILLS.fr.md)
+- 🇬🇧 [docs/SKILLS.en.md](docs/SKILLS.en.md)
+
 ## Conventions
 
 All skills follow a **propose → confirm → write** workflow: they show a diff or a plan and wait for user validation before modifying files.
